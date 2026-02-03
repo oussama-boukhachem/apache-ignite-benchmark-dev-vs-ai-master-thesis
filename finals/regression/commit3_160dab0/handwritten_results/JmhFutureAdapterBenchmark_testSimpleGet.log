@@ -1,0 +1,6 @@
+Exception in thread "main" java.lang.RuntimeException: ERROR: Unable to find the resource: /META-INF/BenchmarkList
+	at org.openjdk.jmh.runner.AbstractResourceReader.getReaders(AbstractResourceReader.java:97)
+	at org.openjdk.jmh.runner.BenchmarkList.find(BenchmarkList.java:103)
+	at org.openjdk.jmh.runner.Runner.internalRun(Runner.java:256)
+	at org.openjdk.jmh.runner.Runner.run(Runner.java:206)
+	at org.openjdk.jmh.Main.main(Main.java:71)

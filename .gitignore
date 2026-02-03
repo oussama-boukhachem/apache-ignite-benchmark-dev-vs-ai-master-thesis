@@ -1,0 +1,61 @@
+# Build outputs
+*.class
+*.jar
+target/
+build/
+*/source/modules/*/target/
+*/source/target/
+
+# Maven
+.mvn/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Logs
+*.log
+*.txt
+!SERVER_README.md
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.eclipse/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test results (we want to keep finals/ but ignore temporary results)
+smoke_test_results/
+smoke_test_results_injected/
+
+# Zip files
+*.zip
+
+# Execution logs (keep only final results)
+*_execution.log
+*_execution_*.log
+prepare_*.log
+build_*.log
+
+# Keep important files
+!finals/**/*.json
+!finals/**/*.log
