@@ -1,0 +1,64 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------------< [0;36morg.apache.ignite:ignite-benchmarks[0;1m >-----------------[m
+[[1;34mINFO[m] [1mBuilding ignite-benchmarks 2.2.0-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+Downloading from apache.snapshots: http://repository.apache.org/snapshots/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/maven-metadata.xml
+Downloading from h2database.com: http://h2database.com/m2-repo/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/maven-metadata.xml
+Downloading from apache.snapshots: http://repository.apache.org/snapshots/org/apache/ignite/ignite-indexing/2.2.0-SNAPSHOT/maven-metadata.xml
+Downloading from h2database.com: http://h2database.com/m2-repo/org/apache/ignite/ignite-indexing/2.2.0-SNAPSHOT/maven-metadata.xml
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-clean-plugin:2.5:clean[m [1m(default-clean)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten-maven-plugin:1.0.0-beta-3:clean[m [1m(flatten.clean.before)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-enforcer-plugin:1.4:enforce[m [1m(default)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-remote-resources-plugin:1.5:process[m [1m(default)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Using 'UTF-8' encoding to copy filtered resources.
+[[1;34mINFO[m] skip non existing resourceDirectory /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/resources
+[[1;34mINFO[m] Copying 3 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten-maven-plugin:1.0.0-beta-3:flatten[m [1m(flatten)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project org.apache.ignite:ignite-benchmarks:jar:2.2.0-SNAPSHOT...
+[[1;33mWARNING[m] Ignoring multiple XML header comment!
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.1:compile[m [1m(default-compile)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;34mINFO[m] Compiling 11 source files to /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/classes
+[[1;33mWARNING[m] /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/jmh/runner/JmhIdeBenchmarkRunner.java: Some input files use unchecked or unsafe operations.
+[[1;33mWARNING[m] /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/jmh/runner/JmhIdeBenchmarkRunner.java: Recompile with -Xlint:unchecked for details.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:testResources[m [1m(default-testResources)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Not copying test resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.1:testCompile[m [1m(default-testCompile)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Not compiling test sources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:copy-dependencies[m [1m(copy-libs)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Copying jmh-core-1.13.jar to /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/libs/jmh-core-1.13.jar
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:2.17:test[m [1m(default-test)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Tests are skipped.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-jar-plugin:2.4:jar[m [1m(default-jar)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Building jar: /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/ignite-benchmarks-2.2.0-SNAPSHOT.jar
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-site-plugin:3.3:attach-descriptor[m [1m(attach-descriptor)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-source-plugin:2.2.1:jar-no-fork[m [1m(source)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Building jar: /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/ignite-benchmarks-2.2.0-SNAPSHOT-sources.jar
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-javadoc-plugin:2.9.1:jar[m [1m(module-javadoc)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Skipping javadoc generation
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-jar-plugin:2.4:test-jar[m [1m(default)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Skipping packaging of the test-jar
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  2.869 s
+[[1;34mINFO[m] Finished at: 2026-01-13T14:16:21+01:00
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

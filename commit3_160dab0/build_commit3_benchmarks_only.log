@@ -1,0 +1,479 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------------< [0;36morg.apache.ignite:ignite-benchmarks[0;1m >-----------------[m
+[[1;34mINFO[m] [1mBuilding ignite-benchmarks 2.2.0-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+Downloading from h2database.com: http://h2database.com/m2-repo/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/maven-metadata.xml
+Downloading from apache.snapshots: http://repository.apache.org/snapshots/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/maven-metadata.xml
+Downloading from h2database.com: http://h2database.com/m2-repo/org/apache/ignite/ignite-indexing/2.2.0-SNAPSHOT/maven-metadata.xml
+Downloading from apache.snapshots: http://repository.apache.org/snapshots/org/apache/ignite/ignite-indexing/2.2.0-SNAPSHOT/maven-metadata.xml
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-clean-plugin:2.5:clean[m [1m(default-clean)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Deleting /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten-maven-plugin:1.0.0-beta-3:clean[m [1m(flatten.clean.before)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Deleting /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/pom-installed.xml
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-enforcer-plugin:1.4:enforce[m [1m(default)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-remote-resources-plugin:1.5:process[m [1m(default)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Using 'UTF-8' encoding to copy filtered resources.
+[[1;34mINFO[m] skip non existing resourceDirectory /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/resources
+[[1;34mINFO[m] Copying 3 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten-maven-plugin:1.0.0-beta-3:flatten[m [1m(flatten)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project org.apache.ignite:ignite-benchmarks:jar:2.2.0-SNAPSHOT...
+[[1;33mWARNING[m] Ignoring multiple XML header comment!
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.1:compile[m [1m(default-compile)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;34mINFO[m] Compiling 14 source files to /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/classes
+[[1;33mWARNING[m] /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/jmh/runner/JmhIdeBenchmarkRunner.java: Some input files use unchecked or unsafe operations.
+[[1;33mWARNING[m] /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/jmh/runner/JmhIdeBenchmarkRunner.java: Recompile with -Xlint:unchecked for details.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:testResources[m [1m(default-testResources)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Using 'UTF-8' encoding to copy filtered resources.
+[[1;34mINFO[m] skip non existing resourceDirectory /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/test/resources
+[[1;34mINFO[m] Copying 3 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.1:testCompile[m [1m(default-testCompile)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] No sources to compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:copy-dependencies[m [1m(copy-libs)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Copying jmh-core-1.13.jar to /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/libs/jmh-core-1.13.jar
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:2.17:test[m [1m(default-test)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Tests are skipped.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-jar-plugin:2.4:jar[m [1m(default-jar)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Building jar: /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/ignite-benchmarks-2.2.0-SNAPSHOT.jar
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-site-plugin:3.3:attach-descriptor[m [1m(attach-descriptor)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-source-plugin:2.2.1:jar-no-fork[m [1m(source)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Building jar: /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/ignite-benchmarks-2.2.0-SNAPSHOT-sources.jar
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-javadoc-plugin:2.9.1:jar[m [1m(module-javadoc)[m @ [36mignite-benchmarks[0;1m ---[m
+Downloading from h2database.com: http://h2database.com/m2-repo/org/apache/ignite/ignite-tools/2.2.0-SNAPSHOT/maven-metadata.xml
+[[1;34mINFO[m] 
+Loading source files for package org.apache.ignite.internal.benchmarks.model...
+[parsing started RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/model/IntValue.java]]
+[parsing completed 10ms]
+Loading source files for package org.apache.ignite.internal.benchmarks.jmh.notify...
+[parsing started RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/jmh/notify/JmhParkVsNotifyBenchmark.java]]
+[parsing completed 1ms]
+[parsing started RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/jmh/notify/JmhWaitStategyBenchmark.java]]
+[parsing completed 5ms]
+Loading source files for package org.apache.ignite.internal.benchmarks.jmh.cache...
+[parsing started RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/jmh/cache/JmhCacheBenchmark.java]]
+[parsing completed 2ms]
+[parsing started RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/jmh/cache/JmhCacheAbstractBenchmark.java]]
+[parsing completed 2ms]
+[parsing started RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/jmh/cache/JmhCacheLocksBenchmark.java]]
+[parsing completed 1ms]
+Loading source files for package org.apache.ignite.internal.benchmarks.jmh.misc...
+[parsing started RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/jmh/misc/JmhIncrementBenchmark.java]]
+[parsing completed 1ms]
+Loading source files for package org.apache.ignite.internal.benchmarks.jmh.runner...
+[parsing started RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/jmh/runner/JmhIdeBenchmarkRunner.java]]
+[parsing completed 2ms]
+Loading source files for package org.apache.ignite.internal.benchmarks.jmh.tree...
+[parsing started RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/jmh/tree/BPlusTreeBenchmark.java]]
+[parsing completed 5ms]
+Loading source files for package org.apache.ignite.internal.benchmarks.jmh.future...
+[parsing started RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/jmh/future/JmhFutureAdapterBenchmark.java]]
+[parsing completed 2ms]
+Loading source files for package org.apache.ignite.internal.benchmarks.jmh.ai...
+[parsing started RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/jmh/ai/JmhIncrementBenchmarkAI.java]]
+[parsing completed 0ms]
+[parsing started RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/jmh/ai/JmhCacheBenchmarkAI.java]]
+[parsing completed 1ms]
+[parsing started RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/jmh/ai/JmhFutureAdapterBenchmarkAI.java]]
+[parsing completed 1ms]
+Loading source files for package org.apache.ignite.internal.benchmarks.jmh...
+[parsing started RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java/org/apache/ignite/internal/benchmarks/jmh/JmhAbstractBenchmark.java]]
+[parsing completed 1ms]
+Constructing Javadoc information...
+[search path for source files: /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/src/main/java]
+[search path for class files: /usr/lib/jvm/java-8-openjdk-amd64/jre/lib/resources.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/sunrsasign.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/jsse.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/jce.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/charsets.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/jfr.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/classes,/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/ext/dnsns.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/ext/nashorn.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/ext/cldrdata.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/ext/sunec.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/ext/zipfs.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/ext/sunpkcs11.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/ext/jaccess.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/ext/sunjce_provider.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/ext/icedtea-sound.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/ext/java-atk-wrapper.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/ext/localedata.jar,/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/classes,/home/amesso/.m2/repository/org/jetbrains/annotations/13.0/annotations-13.0.jar,/home/amesso/.m2/repository/org/apache/commons/commons-math3/3.2/commons-math3-3.2.jar,/home/amesso/.m2/repository/org/apache/lucene/lucene-core/5.5.2/lucene-core-5.5.2.jar,/home/amesso/.m2/repository/net/sf/jopt-simple/jopt-simple/4.6/jopt-simple-4.6.jar,/home/amesso/.m2/repository/com/h2database/h2/1.4.195/h2-1.4.195.jar,/home/amesso/.m2/repository/org/apache/ignite/ignite-indexing/2.2.0-SNAPSHOT/ignite-indexing-2.2.0-SNAPSHOT.jar,/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar,/home/amesso/.m2/repository/org/gridgain/ignite-shmem/1.0.0/ignite-shmem-1.0.0.jar,/home/amesso/.m2/repository/org/apache/lucene/lucene-queries/5.5.2/lucene-queries-5.5.2.jar,/home/amesso/.m2/repository/javax/cache/cache-api/1.0.0/cache-api-1.0.0.jar,/home/amesso/.m2/repository/commons-codec/commons-codec/1.6/commons-codec-1.6.jar,/home/amesso/.m2/repository/org/apache/lucene/lucene-analyzers-common/5.5.2/lucene-analyzers-common-5.5.2.jar,/home/amesso/.m2/repository/org/apache/lucene/lucene-queryparser/5.5.2/lucene-queryparser-5.5.2.jar,/home/amesso/.m2/repository/org/openjdk/jmh/jmh-generator-annprocess/1.13/jmh-generator-annprocess-1.13.jar,/home/amesso/.m2/repository/org/apache/lucene/lucene-sandbox/5.5.2/lucene-sandbox-5.5.2.jar,/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar,/usr/lib/jvm/java-8-openjdk-amd64/jre/../lib/tools.jar]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryObjectException.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryReader.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryWriter.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/Binarylizable.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/Externalizable.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/IOException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectInput.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectOutput.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/Serializable.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/Object.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/ClassNotFoundException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/String.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/util/concurrent/TimeUnit.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/util/concurrent/locks/LockSupport.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/annotations/Benchmark.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/annotations/BenchmarkMode.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/annotations/Fork.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/annotations/Group.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/annotations/GroupThreads.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/annotations/Level.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/annotations/Measurement.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/annotations/Mode.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/annotations/OutputTimeUnit.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/annotations/Scope.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/annotations/Setup.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/annotations/State.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/annotations/Warmup.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/Thread.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/InterruptedException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/util/ArrayList.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/util/Arrays.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/util/Collection.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/util/List.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/util/concurrent/ThreadLocalRandom.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/util/concurrent/atomic/AtomicLong.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/javax/cache/cache-api/1.0.0/cache-api-1.0.0.jar(javax/cache/configuration/Factory.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/javax/cache/cache-api/1.0.0/cache-api-1.0.0.jar(javax/cache/expiry/Duration.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/javax/cache/cache-api/1.0.0/cache-api-1.0.0.jar(javax/cache/expiry/ExpiryPolicy.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/IgniteDataStreamer.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/Ignition.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/cache/CacheAtomicityMode.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/configuration/CacheConfiguration.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/jsr166/ThreadLocalRandom8.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/annotations/TearDown.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/infra/BenchmarkParams.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/results/RunResult.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/runner/Runner.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/runner/RunnerException.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/runner/options/ChainedOptionsBuilder.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/runner/options/OptionsBuilder.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/runner/options/TimeValue.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/Ignite.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/IgniteCache.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/cache/CacheMode.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/cache/CacheRebalanceMode.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/cache/CacheWriteSynchronizationMode.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/configuration/IgniteConfiguration.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/util/typedef/internal/A.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/spi/discovery/tcp/TcpDiscoverySpi.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/spi/discovery/tcp/ipfinder/vm/TcpDiscoveryVmIpFinder.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/Exception.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/Class.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/profile/GCProfiler.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/SuppressWarnings.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/util/concurrent/locks/Lock.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/IgniteLock.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/runner/options/Options.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/ThreadLocal.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/Long.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/util/concurrent/ConcurrentLinkedDeque.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/IgniteCheckedException.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/configuration/MemoryPolicyConfiguration.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/mem/unsafe/UnsafeMemoryProvider.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/pagemem/FullPageId.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/pagemem/PageIdAllocator.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/pagemem/PageMemory.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/pagemem/PageUtils.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/pagemem/impl/PageMemoryNoStoreImpl.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/MemoryMetricsImpl.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/io/BPlusIO.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/io/BPlusInnerIO.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/io/BPlusLeafIO.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/io/IOVersions.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/io/PageIO.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/reuse/ReuseBag.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/reuse/ReuseList.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/logger/java/JavaLogger.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/util/IgniteTree.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/DataStructure.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/util/PageLockListener.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/util/concurrent/ArrayBlockingQueue.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/util/concurrent/BlockingQueue.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/IgniteInternalFuture.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/util/future/GridFutureAdapter.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/lang/IgniteInClosure.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/openjdk/jmh/jmh-core/1.13/jmh-core-1.13.jar(org/openjdk/jmh/annotations/Threads.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/util/Random.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/Override.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/annotation/Annotation.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/annotation/Target.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/annotation/ElementType.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/annotation/Retention.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/annotation/RetentionPolicy.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(sun/misc/Contended.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/spi/IgniteSpiMultipleInstancesSupport.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/spi/discovery/DiscoverySpiOrderSupport.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/spi/discovery/DiscoverySpiHistorySupport.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/spi/IgniteSpiConfiguration.class)]]
+[loading RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/classes/org/apache/ignite/internal/benchmarks/jmh/notify/JmhWaitStategyBenchmark$1.class]]
+[loading RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/classes/org/apache/ignite/internal/benchmarks/jmh/notify/JmhWaitStategyBenchmark$4.class]]
+[loading RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/classes/org/apache/ignite/internal/benchmarks/jmh/notify/JmhWaitStategyBenchmark$3.class]]
+[loading RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/classes/org/apache/ignite/internal/benchmarks/jmh/notify/JmhWaitStategyBenchmark$2.class]]
+[loading RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/classes/org/apache/ignite/internal/benchmarks/jmh/notify/JmhWaitStategyBenchmark$5.class]]
+[loading RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/classes/org/apache/ignite/internal/benchmarks/jmh/misc/JmhIncrementBenchmark$1.class]]
+[loading RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/classes/org/apache/ignite/internal/benchmarks/jmh/tree/BPlusTreeBenchmark$1.class]]
+[loading RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/classes/org/apache/ignite/internal/benchmarks/jmh/future/JmhFutureAdapterBenchmark$CompleteState$1.class]]
+[loading RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/classes/org/apache/ignite/internal/benchmarks/jmh/future/JmhFutureAdapterBenchmark$1.class]]
+[loading RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/classes/org/apache/ignite/internal/benchmarks/jmh/ai/JmhFutureAdapterBenchmarkAI$ConcurrentCompletionState$1.class]]
+[loading RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/classes/org/apache/ignite/internal/benchmarks/jmh/ai/JmhFutureAdapterBenchmarkAI$1.class]]
+[loading RegularFileObject[/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/classes/org/apache/ignite/internal/benchmarks/jmh/ai/JmhIncrementBenchmarkAI$1.class]]
+Registered Taglet org.apache.ignite.tools.javadoc.IgniteLinkTaglet ...
+Standard Doclet version 1.8.0_472
+Building tree for all the packages and classes...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/model/IntValue.html...
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/Writer.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/WriteAbortedException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/UnsupportedEncodingException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/UnixFileSystem.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/UncheckedIOException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/UTFDataFormatException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/SyncFailedException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/StringWriter.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/StringReader.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/StringBufferInputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/StreamTokenizer.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/StreamCorruptedException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/SerializablePermission.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/SerialCallbackContext.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/SequenceInputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/Reader.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/RandomAccessFile.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/RandomAccessFile$1.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/PushbackReader.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/PushbackInputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/PrintWriter.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/PrintStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/PipedWriter.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/PipedReader.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/PipedOutputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/PipedInputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/OutputStreamWriter.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/OutputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/OptionalDataException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectStreamField.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectStreamException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectStreamConstants.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectStreamClass.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectStreamClass$EntryFuture.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectStreamClass$EntryFuture$1.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectStreamClass$6.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectStreamClass$5.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectStreamClass$4.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectStreamClass$3.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectStreamClass$2.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectStreamClass$1.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectOutputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectOutputStream$1.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectInputValidation.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectInputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectInputStream$ValidationList.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectInputStream$ValidationList$Callback.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectInputStream$ValidationList$1.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectInputStream$HandleTable.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectInputStream$HandleTable$HandleList.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectInputStream$2.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ObjectInputStream$1.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/NotSerializableException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/NotActiveException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/LineNumberReader.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/LineNumberInputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/InvalidObjectException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/InvalidClassException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/InterruptedIOException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/InputStreamReader.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/InputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/IOError.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/Flushable.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FilterWriter.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FilterReader.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FilterOutputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FilterInputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FilenameFilter.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FileWriter.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FileSystem.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FileReader.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FilePermissionCollection.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FilePermission.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FilePermission$1.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FileOutputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FileOutputStream$1.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FileNotFoundException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FileInputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FileInputStream$1.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FileFilter.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FileDescriptor.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/FileDescriptor$1.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/File.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ExpiringCache.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ExpiringCache$1.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/EOFException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/DeleteOnExitHook.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/DeleteOnExitHook$1.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/DefaultFileSystem.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/DataOutputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/DataOutput.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/DataInputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/DataInput.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/Console.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/Console$3.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/Console$2.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/Console$1.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/Closeable.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/CharConversionException.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/CharArrayWriter.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/CharArrayReader.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ByteArrayOutputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/ByteArrayInputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/BufferedWriter.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/BufferedReader.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/BufferedReader$1.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/BufferedOutputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/BufferedInputStream.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/io/Bits.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryTypeConfiguration.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryType.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinarySerializer.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryReflectiveSerializer.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryRawWriter.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryRawReader.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryObjectBuilder.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryObject.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryNameMapper.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryMapFactory.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryInvalidTypeException.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryIdMapper.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryField.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryCollectionFactory.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryBasicNameMapper.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/binary/BinaryBasicIdMapper.class)]]
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/notify/JmhParkVsNotifyBenchmark.html...
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/FunctionalInterface.class)]]
+[loading ZipFileIndexFileObject[/usr/lib/jvm/java-8-openjdk-amd64/jre/lib/rt.jar(java/lang/annotation/Inherited.class)]]
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/notify/JmhWaitStategyBenchmark.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/cache/JmhCacheAbstractBenchmark.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/cache/JmhCacheBenchmark.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/cache/JmhCacheLocksBenchmark.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/misc/JmhIncrementBenchmark.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/runner/JmhIdeBenchmarkRunner.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/tree/BPlusTreeBenchmark.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/tree/BPlusTreeBenchmark.TestTree.html...
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$DestroyBag.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$AskNeighbor.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$Search.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$Replace.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$Insert.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$RemoveFromLeaf.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$LockBackAndRmvFromLeaf.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$LockBackAndTail.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$LockTailForward.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$LockTail.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$CutRoot.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$AddRoot.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$InitRoot.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$Get.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$GetOne.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$GetCursor.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$Put.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$Invoke.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$Remove.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$Tail.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$ForwardCursor.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$GetPageHandler.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$TreeMetaData.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$Result.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$Bool.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/util/IgniteTree$InvokeClosure.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/util/IgniteTree$OperationType.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/util/lang/GridCursor.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/util/PageHandler.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$2.class)]]
+[loading ZipFileIndexFileObject[/home/amesso/.m2/repository/org/apache/ignite/ignite-core/2.2.0-SNAPSHOT/ignite-core-2.2.0-SNAPSHOT.jar(org/apache/ignite/internal/processors/cache/persistence/tree/BPlusTree$1.class)]]
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/future/JmhFutureAdapterBenchmark.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/future/JmhFutureAdapterBenchmark.CompleteState.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/ai/JmhCacheBenchmarkAI.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/ai/JmhFutureAdapterBenchmarkAI.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/ai/JmhFutureAdapterBenchmarkAI.ConcurrentCompletionState.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/ai/JmhIncrementBenchmarkAI.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/JmhAbstractBenchmark.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/overview-frame.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/package-frame.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/package-summary.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/package-tree.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/ai/package-frame.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/ai/package-summary.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/ai/package-tree.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/cache/package-frame.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/cache/package-summary.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/cache/package-tree.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/future/package-frame.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/future/package-summary.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/future/package-tree.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/misc/package-frame.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/misc/package-summary.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/misc/package-tree.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/notify/package-frame.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/notify/package-summary.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/notify/package-tree.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/runner/package-frame.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/runner/package-summary.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/runner/package-tree.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/tree/package-frame.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/tree/package-summary.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/tree/package-tree.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/model/package-frame.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/model/package-summary.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/model/package-tree.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/constant-values.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/serialized-form.html...
+Copying file StandardDocFile[file:/home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/../../parent/../assembly/docfiles/javadoc.css] to file javadoc.css...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/model/class-use/IntValue.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/notify/class-use/JmhParkVsNotifyBenchmark.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/notify/class-use/JmhWaitStategyBenchmark.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/cache/class-use/JmhCacheBenchmark.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/cache/class-use/JmhCacheAbstractBenchmark.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/cache/class-use/JmhCacheLocksBenchmark.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/misc/class-use/JmhIncrementBenchmark.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/runner/class-use/JmhIdeBenchmarkRunner.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/tree/class-use/BPlusTreeBenchmark.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/tree/class-use/BPlusTreeBenchmark.TestTree.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/future/class-use/JmhFutureAdapterBenchmark.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/future/class-use/JmhFutureAdapterBenchmark.CompleteState.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/ai/class-use/JmhCacheBenchmarkAI.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/ai/class-use/JmhIncrementBenchmarkAI.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/ai/class-use/JmhFutureAdapterBenchmarkAI.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/ai/class-use/JmhFutureAdapterBenchmarkAI.ConcurrentCompletionState.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/class-use/JmhAbstractBenchmark.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/package-use.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/ai/package-use.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/cache/package-use.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/future/package-use.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/misc/package-use.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/notify/package-use.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/runner/package-use.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/jmh/tree/package-use.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/org/apache/ignite/internal/benchmarks/model/package-use.html...
+Building index for all the packages and classes...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/overview-tree.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/index-all.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/deprecated-list.html...
+Building index for all classes...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/allclasses-frame.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/allclasses-noframe.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/index.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/overview-summary.html...
+Generating /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/apidocs/help-doc.html...
+Note: Custom tags that could override future standard tags:  @ignitelink. To avoid potential overrides, use at least one period character (.) in custom tag names.
+Note: Custom tags that were not seen:  @ignitelink
+[done in 863 ms]
+[[1;34mINFO[m] Building jar: /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/ignite-benchmarks-2.2.0-SNAPSHOT-javadoc.jar
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-jar-plugin:2.4:test-jar[m [1m(default)[m @ [36mignite-benchmarks[0;1m ---[m
+[[1;34mINFO[m] Building jar: /home/amesso/Desktop/thesis/2026repos/1pair/commit3_160dab0/source/modules/benchmarks/target/ignite-benchmarks-2.2.0-SNAPSHOT-tests.jar
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  4.268 s
+[[1;34mINFO[m] Finished at: 2026-01-21T22:29:58+01:00
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
